@@ -53,7 +53,7 @@ def hero_section() -> None:
     st.markdown(
         '<div class="hero-container">'
         '<div class="hero-title">THE LOST ALGORITHM</div>'
-        '<div class="hero-subtitle">◈ CSE CODING CLUB TREASURE HUNT ◈</div>'
+        '<div class="hero-subtitle">◈ SVIT - CSE CODING CLUB TREASURE HUNT ◈</div>'
         '<div class="hero-tagline">Ten rounds. Thirty challenges. One hidden treasure.</div>'
         '</div>',
         unsafe_allow_html=True,
